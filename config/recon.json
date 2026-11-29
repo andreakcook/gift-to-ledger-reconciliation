@@ -1,0 +1,6 @@
+{
+  "contribution_accounts": ["4010", "4020", "4110"],
+  "deposit_lag_days": 7,
+  "lookback_days": 7,
+  "lookahead_days": 14
+}

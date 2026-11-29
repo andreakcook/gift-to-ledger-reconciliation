@@ -1,0 +1,144 @@
+je_number,date,account_number,account_name,class,memo,debit,credit
+JE-202610-001,2026-10-01,1010,Operating Checking,,Online giving payout ON-20260929,292.80,
+JE-202610-001,2026-10-01,6150,Payment Processing Fees,Unrestricted,Processor fees,7.20,
+JE-202610-001,2026-10-01,4020,Contributions - Restricted,Family Assistance,Online giving payout ON-20260929,,50.00
+JE-202610-001,2026-10-01,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20260929,,250.00
+JE-202610-002,2026-10-02,1010,Operating Checking,,Check deposit CK-20261002,4350.00,
+JE-202610-002,2026-10-02,4010,Contributions - Unrestricted,Unrestricted,Check deposit CK-20261002,,2600.00
+JE-202610-002,2026-10-02,4020,Contributions - Restricted,Youth Scholarship,Check deposit CK-20261002,,1750.00
+JE-202610-003,2026-10-02,1010,Operating Checking,,Online giving payout ON-20260930,292.50,
+JE-202610-003,2026-10-02,6150,Payment Processing Fees,Unrestricted,Processor fees,7.50,
+JE-202610-003,2026-10-02,4020,Contributions - Restricted,Family Assistance,Online giving payout ON-20260930,,150.00
+JE-202610-003,2026-10-02,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20260930,,100.00
+JE-202610-003,2026-10-02,4020,Contributions - Restricted,Youth Scholarship,Online giving payout ON-20260930,,50.00
+JE-202610-004,2026-10-05,1010,Operating Checking,,Online giving payout ON-20261001,243.30,
+JE-202610-004,2026-10-05,6150,Payment Processing Fees,Unrestricted,Processor fees,6.70,
+JE-202610-004,2026-10-05,4020,Contributions - Restricted,Pool Renewal,Online giving payout ON-20261001,,50.00
+JE-202610-004,2026-10-05,4020,Contributions - Restricted,Family Assistance,Online giving payout ON-20261001,,50.00
+JE-202610-004,2026-10-05,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261001,,150.00
+JE-202610-005,2026-10-05,1010,Operating Checking,,Online giving payout ON-20261002,244.20,
+JE-202610-005,2026-10-05,6150,Payment Processing Fees,Unrestricted,Processor fees,5.80,
+JE-202610-005,2026-10-05,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261002,,250.00
+JE-202610-006,2026-10-05,1010,Operating Checking,,Online giving payout ON-20261003,146.10,
+JE-202610-006,2026-10-05,6150,Payment Processing Fees,Unrestricted,Processor fees,3.90,
+JE-202610-006,2026-10-05,4020,Contributions - Restricted,Family Assistance,Online giving payout ON-20261003,,50.00
+JE-202610-006,2026-10-05,4020,Contributions - Restricted,Youth Scholarship,Online giving payout ON-20261003,,100.00
+JE-202610-007,2026-10-05,1010,Operating Checking,,Program fees,3125.00,
+JE-202610-007,2026-10-05,4510,Program Fees,Unrestricted,Swim lesson and camp fees,,3125.00
+JE-202610-008,2026-10-06,1010,Operating Checking,,Online giving payout ON-20261004,24.15,
+JE-202610-008,2026-10-06,6150,Payment Processing Fees,Unrestricted,Processor fees,0.85,
+JE-202610-008,2026-10-06,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261004,,25.00
+JE-202610-009,2026-10-07,1010,Operating Checking,,Online giving payout ON-20261005,341.40,
+JE-202610-009,2026-10-07,6150,Payment Processing Fees,Unrestricted,Processor fees,8.60,
+JE-202610-009,2026-10-07,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261005,,350.00
+JE-202610-010,2026-10-08,1010,Operating Checking,,Online giving payout ON-20261006,145.80,
+JE-202610-010,2026-10-08,6150,Payment Processing Fees,Unrestricted,Processor fees,4.20,
+JE-202610-010,2026-10-08,4020,Contributions - Restricted,Family Assistance,Online giving payout ON-20261006,,100.00
+JE-202610-010,2026-10-08,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261006,,50.00
+JE-202610-011,2026-10-09,1010,Operating Checking,,Check deposit CK-20261009,3100.00,
+JE-202610-011,2026-10-09,4020,Contributions - Restricted,Pool Renewal,Check deposit CK-20261009,,1000.00
+JE-202610-011,2026-10-09,4020,Contributions - Restricted,Family Assistance,Check deposit CK-20261009,,1000.00
+JE-202610-011,2026-10-09,4010,Contributions - Unrestricted,Unrestricted,Check deposit CK-20261009,,550.00
+JE-202610-011,2026-10-09,4020,Contributions - Restricted,Youth Scholarship,Check deposit CK-20261009,,550.00
+JE-202610-012,2026-10-09,1010,Operating Checking,,Check deposit CK-20261009-MAJOR,2500.00,
+JE-202610-012,2026-10-09,4010,Contributions - Unrestricted,Unrestricted,Check deposit CK-20261009-MAJOR,,2500.00
+JE-202610-013,2026-10-09,1010,Operating Checking,,Online giving payout ON-20261007,414.45,
+JE-202610-013,2026-10-09,6150,Payment Processing Fees,Unrestricted,Processor fees,10.55,
+JE-202610-013,2026-10-09,4020,Contributions - Restricted,Pool Renewal,Online giving payout ON-20261007,,50.00
+JE-202610-013,2026-10-09,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261007,,375.00
+JE-202610-014,2026-10-12,1010,Operating Checking,,Online giving payout ON-20261008,488.40,
+JE-202610-014,2026-10-12,6150,Payment Processing Fees,Unrestricted,Processor fees,11.60,
+JE-202610-014,2026-10-12,4020,Contributions - Restricted,Pool Renewal,Online giving payout ON-20261008,,250.00
+JE-202610-014,2026-10-12,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261008,,250.00
+JE-202610-015,2026-10-12,1010,Operating Checking,,Online giving payout ON-20261009,96.90,
+JE-202610-015,2026-10-12,6150,Payment Processing Fees,Unrestricted,Processor fees,3.10,
+JE-202610-015,2026-10-12,4020,Contributions - Restricted,Family Assistance,Online giving payout ON-20261009,,25.00
+JE-202610-015,2026-10-12,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261009,,75.00
+JE-202610-016,2026-10-12,1010,Operating Checking,,Online giving payout ON-20261010,439.20,
+JE-202610-016,2026-10-12,6150,Payment Processing Fees,Unrestricted,Processor fees,10.80,
+JE-202610-016,2026-10-12,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261010,,450.00
+JE-202610-017,2026-10-13,1010,Operating Checking,,Online giving payout ON-20261011,146.10,
+JE-202610-017,2026-10-13,6150,Payment Processing Fees,Unrestricted,Processor fees,3.90,
+JE-202610-017,2026-10-13,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261011,,150.00
+JE-202610-018,2026-10-14,1010,Operating Checking,,Grant deposit,5000.00,
+JE-202610-018,2026-10-14,4020,Contributions - Restricted,Family Assistance,"Riverbend Valley Foundation grant, family assistance",,5000.00
+JE-202610-019,2026-10-14,1010,Operating Checking,,Online giving payout ON-20261012,121.65,
+JE-202610-019,2026-10-14,6150,Payment Processing Fees,Unrestricted,Processor fees,3.35,
+JE-202610-019,2026-10-14,4020,Contributions - Restricted,Pool Renewal,Online giving payout ON-20261012,,25.00
+JE-202610-019,2026-10-14,4020,Contributions - Restricted,Youth Scholarship,Online giving payout ON-20261012,,100.00
+JE-202610-020,2026-10-15,1010,Operating Checking,,Online giving payout ON-20261013,243.60,
+JE-202610-020,2026-10-15,6150,Payment Processing Fees,Unrestricted,Processor fees,6.40,
+JE-202610-020,2026-10-15,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261013,,250.00
+JE-202610-021,2026-10-16,1010,Operating Checking,,Check deposit CK-20261016,1350.00,
+JE-202610-021,2026-10-16,4010,Contributions - Unrestricted,Unrestricted,Check deposit CK-20261016,,300.00
+JE-202610-021,2026-10-16,4020,Contributions - Restricted,Youth Scholarship,Check deposit CK-20261016,,1050.00
+JE-202610-022,2026-10-16,1010,Operating Checking,,Online giving payout ON-20261014,487.80,
+JE-202610-022,2026-10-16,6150,Payment Processing Fees,Unrestricted,Processor fees,12.20,
+JE-202610-022,2026-10-16,4020,Contributions - Restricted,Family Assistance,Online giving payout ON-20261014,,400.00
+JE-202610-022,2026-10-16,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261014,,100.00
+JE-202610-023,2026-10-16,1010,Operating Checking,,Pledge payment,4000.00,
+JE-202610-023,2026-10-16,4020,Contributions - Restricted,Pool Renewal,"Pool renewal pledge, payment 1 of 3",,4000.00
+JE-202610-024,2026-10-19,1010,Operating Checking,,Online giving payout ON-20261015,121.65,
+JE-202610-024,2026-10-19,6150,Payment Processing Fees,Unrestricted,Processor fees,3.35,
+JE-202610-024,2026-10-19,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261015,,125.00
+JE-202610-025,2026-10-19,1010,Operating Checking,,Online giving payout ON-20261016,48.60,
+JE-202610-025,2026-10-19,6150,Payment Processing Fees,Unrestricted,Processor fees,1.40,
+JE-202610-025,2026-10-19,4020,Contributions - Restricted,Pool Renewal,Online giving payout ON-20261016,,50.00
+JE-202610-026,2026-10-19,1010,Operating Checking,,Online giving payout ON-20261017,561.15,
+JE-202610-026,2026-10-19,6150,Payment Processing Fees,Unrestricted,Processor fees,13.85,
+JE-202610-026,2026-10-19,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261017,,575.00
+JE-202610-027,2026-10-19,1010,Operating Checking,,Program fees,3125.00,
+JE-202610-027,2026-10-19,4510,Program Fees,Unrestricted,Swim lesson and camp fees,,3125.00
+JE-202610-028,2026-10-20,1010,Operating Checking,,Online giving payout ON-20261018,96.90,
+JE-202610-028,2026-10-20,6150,Payment Processing Fees,Unrestricted,Processor fees,3.10,
+JE-202610-028,2026-10-20,4020,Contributions - Restricted,Pool Renewal,Online giving payout ON-20261018,,50.00
+JE-202610-028,2026-10-20,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261018,,25.00
+JE-202610-028,2026-10-20,4020,Contributions - Restricted,Youth Scholarship,Online giving payout ON-20261018,,25.00
+JE-202610-029,2026-10-21,1010,Operating Checking,,Online giving payout ON-20261019,48.60,
+JE-202610-029,2026-10-21,6150,Payment Processing Fees,Unrestricted,Processor fees,1.40,
+JE-202610-029,2026-10-21,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261019,,50.00
+JE-202610-030,2026-10-22,1010,Operating Checking,,Online giving payout ON-20261020,97.20,
+JE-202610-030,2026-10-22,6150,Payment Processing Fees,Unrestricted,Processor fees,2.80,
+JE-202610-030,2026-10-22,4020,Contributions - Restricted,Pool Renewal,Online giving payout ON-20261020,,50.00
+JE-202610-030,2026-10-22,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261020,,50.00
+JE-202610-031,2026-10-23,1010,Operating Checking,,Check deposit CK-20261023,15000.00,
+JE-202610-031,2026-10-23,4110,Special Event Revenue,Special Events,Check deposit CK-20261023,,12000.00
+JE-202610-031,2026-10-23,4010,Contributions - Unrestricted,Unrestricted,Check deposit CK-20261023,,1750.00
+JE-202610-031,2026-10-23,4020,Contributions - Restricted,Youth Scholarship,Check deposit CK-20261023,,1250.00
+JE-202610-032,2026-10-23,1010,Operating Checking,,Online giving payout ON-20261021,48.60,
+JE-202610-032,2026-10-23,6150,Payment Processing Fees,Unrestricted,Processor fees,1.40,
+JE-202610-032,2026-10-23,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261021,,50.00
+JE-202610-033,2026-10-26,1010,Operating Checking,,Online giving payout ON-20261023,537.00,
+JE-202610-033,2026-10-26,6150,Payment Processing Fees,Unrestricted,Processor fees,13.00,
+JE-202610-033,2026-10-26,4020,Contributions - Restricted,Family Assistance,Online giving payout ON-20261023,,400.00
+JE-202610-033,2026-10-26,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261023,,150.00
+JE-202610-034,2026-10-26,1010,Operating Checking,,Online giving payout ON-20261024,194.70,
+JE-202610-034,2026-10-26,6150,Payment Processing Fees,Unrestricted,Processor fees,5.30,
+JE-202610-034,2026-10-26,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261024,,200.00
+JE-202610-035,2026-10-27,1010,Operating Checking,,Online giving payout ON-20261025,97.20,
+JE-202610-035,2026-10-27,6150,Payment Processing Fees,Unrestricted,Processor fees,2.80,
+JE-202610-035,2026-10-27,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261025,,100.00
+JE-202610-036,2026-10-28,1010,Operating Checking,,Online giving payout ON-20261026,390.60,
+JE-202610-036,2026-10-28,6150,Payment Processing Fees,Unrestricted,Processor fees,9.40,
+JE-202610-036,2026-10-28,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261026,,150.00
+JE-202610-036,2026-10-28,4020,Contributions - Restricted,Youth Scholarship,Online giving payout ON-20261026,,250.00
+JE-202610-037,2026-10-29,1010,Operating Checking,,Online giving payout ON-20261027,24.15,
+JE-202610-037,2026-10-29,6150,Payment Processing Fees,Unrestricted,Processor fees,0.85,
+JE-202610-037,2026-10-29,4020,Contributions - Restricted,Pool Renewal,Online giving payout ON-20261027,,25.00
+JE-202610-038,2026-10-30,1010,Operating Checking,,Online giving payout ON-20261028,195.00,
+JE-202610-038,2026-10-30,6150,Payment Processing Fees,Unrestricted,Processor fees,5.00,
+JE-202610-038,2026-10-30,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261028,,200.00
+JE-202611-039,2026-11-02,1010,Operating Checking,,Check deposit CK-20261102,8350.00,
+JE-202611-039,2026-11-02,4110,Special Event Revenue,Special Events,Check deposit CK-20261102,,4000.00
+JE-202611-039,2026-11-02,4010,Contributions - Unrestricted,Unrestricted,Check deposit CK-20261102,,2300.00
+JE-202611-039,2026-11-02,4020,Contributions - Restricted,Youth Scholarship,Check deposit CK-20261102,,2050.00
+JE-202611-040,2026-11-02,1010,Operating Checking,,Online giving payout ON-20261029,341.40,
+JE-202611-040,2026-11-02,6150,Payment Processing Fees,Unrestricted,Processor fees,8.60,
+JE-202611-040,2026-11-02,4020,Contributions - Restricted,Family Assistance,Online giving payout ON-20261029,,150.00
+JE-202611-040,2026-11-02,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261029,,200.00
+JE-202611-041,2026-11-02,1010,Operating Checking,,Online giving payout ON-20261030,48.60,
+JE-202611-041,2026-11-02,6150,Payment Processing Fees,Unrestricted,Processor fees,1.40,
+JE-202611-041,2026-11-02,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261030,,50.00
+JE-202611-042,2026-11-02,1010,Operating Checking,,Online giving payout ON-20261031,48.60,
+JE-202611-042,2026-11-02,6150,Payment Processing Fees,Unrestricted,Processor fees,1.40,
+JE-202611-042,2026-11-02,4010,Contributions - Unrestricted,Unrestricted,Online giving payout ON-20261031,,50.00

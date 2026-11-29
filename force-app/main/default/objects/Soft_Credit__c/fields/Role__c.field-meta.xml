@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Role__c</fullName>
+<description>Why this household is recognized.</description>
+    <label>Role</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Donor-advised fund recommender</fullName>
+                <default>false</default>
+                <label>Donor-advised fund recommender</label>
+            </value>
+            <value>
+                <fullName>Household member</fullName>
+                <default>false</default>
+                <label>Household member</label>
+            </value>
+            <value>
+                <fullName>Matching gift employee</fullName>
+                <default>false</default>
+                <label>Matching gift employee</label>
+            </value>
+            <value>
+                <fullName>Tribute</fullName>
+                <default>false</default>
+                <label>Tribute</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

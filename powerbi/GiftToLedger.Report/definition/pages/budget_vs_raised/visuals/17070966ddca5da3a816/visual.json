@@ -1,0 +1,129 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.3.0/schema.json",
+  "name": "17070966ddca5da3a816",
+  "position": {
+    "x": 24,
+    "y": 440,
+    "z": 0,
+    "width": 1232,
+    "height": 256
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fund"
+                    }
+                  },
+                  "Property": "Fund Name"
+                }
+              },
+              "queryRef": "Fund.Fund Name",
+              "nativeQueryRef": "Fund Name"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Budget"
+                    }
+                  },
+                  "Property": "Budget Amount"
+                }
+              },
+              "queryRef": "Budget.Budget Amount",
+              "nativeQueryRef": "Budget Amount"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Gift Line"
+                    }
+                  },
+                  "Property": "Development Hard Credit"
+                }
+              },
+              "queryRef": "Gift Line.Development Hard Credit",
+              "nativeQueryRef": "Development Hard Credit"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Budget"
+                    }
+                  },
+                  "Property": "Raised vs Budget"
+                }
+              },
+              "queryRef": "Budget.Raised vs Budget",
+              "nativeQueryRef": "Raised vs Budget"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ledger Line"
+                    }
+                  },
+                  "Property": "Finance Booked"
+                }
+              },
+              "queryRef": "Ledger Line.Finance Booked",
+              "nativeQueryRef": "Finance Booked"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Budget"
+                    }
+                  },
+                  "Property": "Booked vs Budget"
+                }
+              },
+              "queryRef": "Budget.Booked vs Budget",
+              "nativeQueryRef": "Booked vs Budget"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Budget vs raised (hard credit) and booked'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

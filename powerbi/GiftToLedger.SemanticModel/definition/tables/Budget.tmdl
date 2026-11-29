@@ -1,0 +1,43 @@
+table Budget
+	lineageTag: 2b005160-e43f-53e2-8457-718bb27112ed
+
+	measure 'Budget Amount' = SUM(Budget[Budget])
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: d4f3d7bd-5d4d-5db8-aef1-dcdf5f433e0f
+
+	measure 'Raised vs Budget' = [Development Hard Credit] - [Budget Amount]
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: e9bdc28f-9665-5ced-84cb-d285e69b14fb
+
+	measure 'Booked vs Budget' = [Finance Booked] - [Budget Amount]
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 0f5533ff-8911-5611-b618-48edab06ee9b
+
+	column 'Fund Code'
+		dataType: string
+		lineageTag: de38f3fd-9bf6-531c-9179-9080733c3b3b
+		summarizeBy: none
+		sourceColumn: fund_code
+
+	column Month
+		dataType: string
+		lineageTag: 9477e34a-b7d4-5204-b33b-2bbdcfed59e8
+		summarizeBy: none
+		sourceColumn: month
+
+	column Budget
+		dataType: decimal
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 733e6c84-c311-5023-bee9-d209c4bb82a6
+		summarizeBy: sum
+		sourceColumn: budget
+
+	partition Budget = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_budget.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"fund_code", type text}, {"month", type text}, {"budget", Currency.Type}}, "en-US")
+				in
+				    Typed

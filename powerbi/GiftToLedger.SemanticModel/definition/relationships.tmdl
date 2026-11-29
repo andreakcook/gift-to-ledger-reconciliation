@@ -1,0 +1,23 @@
+relationship bf109bdb-8c9d-55c1-894a-93dba448d426
+	fromColumn: 'Gift Line'.'Fund Code'
+	toColumn: Fund.'Fund Code'
+
+relationship b10685e1-0d03-5514-b514-0a1bdc80decf
+	fromColumn: 'Ledger Line'.'Fund Code'
+	toColumn: Fund.'Fund Code'
+
+relationship 866df284-922d-5a1e-873c-bbf47230868d
+	fromColumn: Exception.'Fund Code'
+	toColumn: Fund.'Fund Code'
+
+relationship 03936c9e-99f7-5612-a930-f0a954ec19fe
+	fromColumn: Bridge.'Fund Code'
+	toColumn: Fund.'Fund Code'
+
+relationship 0de94ca8-f968-53f6-9b7c-e46bcbd4b20f
+	fromColumn: Budget.'Fund Code'
+	toColumn: Fund.'Fund Code'
+
+relationship 15be128c-cb16-54ca-8231-340815f1414c
+	fromColumn: Exception.'Exception Type'
+	toColumn: 'Exception Type'.'Exception Type'

@@ -1,0 +1,17 @@
+{
+  "period": "2026-10",
+  "development_reported": "52500.00",
+  "finance_booked": "42100.00",
+  "difference": "10400.00",
+  "explained": "10400.00",
+  "unexplained": "0.00",
+  "matches": 65,
+  "exceptions": {
+    "Timing": 14,
+    "Fund mismatch": 1,
+    "Missing in ledger": 3,
+    "Missing in Salesforce": 1,
+    "Pledge treatment": 1,
+    "Soft credit": 1
+  }
+}

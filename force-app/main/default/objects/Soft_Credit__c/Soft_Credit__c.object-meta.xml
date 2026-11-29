@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <description>Recognition for someone other than the legal donor, such as the household that recommended a donor-advised fund gift. Not money: it is never booked in the ledger.</description>
+    <enableActivities>false</enableActivities>
+    <enableHistory>true</enableHistory>
+    <enableReports>true</enableReports>
+    <enableSearch>true</enableSearch>
+    <enableSharing>true</enableSharing>
+    <enableBulkApi>true</enableBulkApi>
+    <enableStreamingApi>true</enableStreamingApi>
+    <label>Soft Credit</label>
+    <nameField>
+        <displayFormat>SC-{00000}</displayFormat>
+        <label>Soft Credit Number</label>
+        <type>AutoNumber</type>
+    </nameField>
+    <pluralLabel>Soft Credits</pluralLabel>
+    <sharingModel>ControlledByParent</sharingModel>
+</CustomObject>

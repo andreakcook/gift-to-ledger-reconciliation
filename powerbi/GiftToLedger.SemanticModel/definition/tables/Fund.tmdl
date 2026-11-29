@@ -1,0 +1,43 @@
+table Fund
+	lineageTag: 24bf2a65-8464-5089-b946-609cb38e67ad
+
+	column 'Fund Code'
+		dataType: string
+		lineageTag: a720e381-1503-56a4-b34a-32a07b918368
+		summarizeBy: none
+		sourceColumn: fund_code
+
+	column 'Fund Name'
+		dataType: string
+		lineageTag: 35837568-f843-58b8-8e46-d9361a7cccbe
+		summarizeBy: none
+		sourceColumn: fund_name
+		sortByColumn: 'Fund Sort'
+
+	column Restriction
+		dataType: string
+		lineageTag: 716f5bce-9805-5b74-8674-ba32f8d09cde
+		summarizeBy: none
+		sourceColumn: restriction
+
+	column 'GL Class'
+		dataType: string
+		lineageTag: 797ce944-aae9-5ffb-983e-4c119a9c62d8
+		summarizeBy: none
+		sourceColumn: gl_class
+
+	column 'Fund Sort'
+		dataType: int64
+		lineageTag: 22130e08-88fc-56d9-ae26-0c030120029e
+		summarizeBy: none
+		sourceColumn: fund_sort
+
+	partition Fund = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_fund.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"fund_code", type text}, {"fund_name", type text}, {"restriction", type text}, {"gl_class", type text}, {"fund_sort", Int64.Type}}, "en-US")
+				in
+				    Typed

@@ -1,0 +1,46 @@
+fund_code,step_sort,step,amount
+GEN,1,Development reported,10500.00
+GEN,2,Timing,-650.00
+GEN,3,Fund mismatch,2500.00
+GEN,4,Missing in ledger,-150.00
+GEN,5,Missing in Salesforce,0.00
+GEN,6,Pledge treatment,0.00
+GEN,7,Soft credit,0.00
+GEN,8,Unexplained,0.00
+GEN,9,Finance booked,12200.00
+EVT,1,Development reported,16000.00
+EVT,2,Timing,-4000.00
+EVT,3,Fund mismatch,0.00
+EVT,4,Missing in ledger,0.00
+EVT,5,Missing in Salesforce,0.00
+EVT,6,Pledge treatment,0.00
+EVT,7,Soft credit,0.00
+EVT,8,Unexplained,0.00
+EVT,9,Finance booked,12000.00
+YTH,1,Development reported,10025.00
+YTH,2,Timing,-1250.00
+YTH,3,Fund mismatch,-2500.00
+YTH,4,Missing in ledger,-150.00
+YTH,5,Missing in Salesforce,0.00
+YTH,6,Pledge treatment,0.00
+YTH,7,Soft credit,-1000.00
+YTH,8,Unexplained,0.00
+YTH,9,Finance booked,5125.00
+FAM,1,Development reported,2425.00
+FAM,2,Timing,50.00
+FAM,3,Fund mismatch,0.00
+FAM,4,Missing in ledger,-250.00
+FAM,5,Missing in Salesforce,5000.00
+FAM,6,Pledge treatment,0.00
+FAM,7,Soft credit,0.00
+FAM,8,Unexplained,0.00
+FAM,9,Finance booked,7225.00
+AQU,1,Development reported,13550.00
+AQU,2,Timing,0.00
+AQU,3,Fund mismatch,0.00
+AQU,4,Missing in ledger,0.00
+AQU,5,Missing in Salesforce,0.00
+AQU,6,Pledge treatment,-8000.00
+AQU,7,Soft credit,0.00
+AQU,8,Unexplained,0.00
+AQU,9,Finance booked,5550.00

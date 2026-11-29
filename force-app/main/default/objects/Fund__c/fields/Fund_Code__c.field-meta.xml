@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fund_Code__c</fullName>
+<description>Short code shared with finance. The matcher maps it to the ledger class through GL Class.</description>
+    <externalId>true</externalId>
+    <label>Fund Code</label>
+    <length>10</length>
+    <required>true</required>
+    <type>Text</type>
+    <unique>true</unique>
+    <caseSensitive>false</caseSensitive>
+</CustomField>

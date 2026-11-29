@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "GiftToLedger"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "49cd6f0e-d9d7-5366-aab5-fe8b42028911"
+  }
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Opportunity$Name</field>
+    </columns>
+    <columns>
+        <field>Opportunity$Account</field>
+    </columns>
+    <columns>
+        <field>Opportunity$CloseDate</field>
+    </columns>
+    <columns>
+        <field>Opportunity$Gift_Type__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Opportunity.Gift_Allocations__r$Amount__c</field>
+    </columns>
+    <description>What development says it raised in October 2026, by fund, on hard credit. Compare with the reconciliation bridge.</description>
+
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Opportunity.Gift_Allocations__r$Fund__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Raised by Fund: October 2026</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>Gifts_with_Fund_Allocations__c</reportType>
+    <scope>organization</scope>
+    <showDetails>false</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Opportunity$CloseDate</dateColumn>
+        <endDate>2026-10-31</endDate>
+        <interval>INTERVAL_CUSTOM</interval>
+        <startDate>2026-10-01</startDate>
+    </timeFrameFilter>
+</Report>

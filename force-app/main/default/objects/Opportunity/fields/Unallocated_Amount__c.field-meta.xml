@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Unallocated_Amount__c</fullName>
+<description>Gift amount not yet designated to a fund. Should be zero before month-end close.</description>
+    <formula>BLANKVALUE(Amount, 0) - BLANKVALUE(Allocated_Amount__c, 0)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Unallocated Amount</label>
+    <precision>18</precision>
+    <scale>2</scale>
+    <type>Currency</type>
+</CustomField>

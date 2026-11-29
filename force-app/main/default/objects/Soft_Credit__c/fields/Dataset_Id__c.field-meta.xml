@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dataset_Id__c</fullName>
+<description>Soft credit ID from the Riverbend demo dataset. The loader upserts on this key so reruns never duplicate.</description>
+    <externalId>true</externalId>
+    <label>Dataset Id</label>
+    <length>40</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>true</unique>
+    <caseSensitive>false</caseSensitive>
+</CustomField>

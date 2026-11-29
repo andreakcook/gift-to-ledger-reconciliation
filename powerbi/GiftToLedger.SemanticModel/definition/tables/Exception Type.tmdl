@@ -1,0 +1,37 @@
+table 'Exception Type'
+	lineageTag: 6262dbcd-5eed-5b0a-b318-18b65ee19d6c
+
+	column 'Exception Type'
+		dataType: string
+		lineageTag: 9db399cf-629c-5ca9-9e5b-49367cfeefcc
+		summarizeBy: none
+		sourceColumn: exception_type
+		sortByColumn: 'Type Sort'
+
+	column Owner
+		dataType: string
+		lineageTag: 5f00156c-1d1e-53bf-8df2-fb7675555d8a
+		summarizeBy: none
+		sourceColumn: owner
+
+	column 'Next Step'
+		dataType: string
+		lineageTag: 9edef5a0-3c54-5bb5-8f48-c21f1a433678
+		summarizeBy: none
+		sourceColumn: next_step
+
+	column 'Type Sort'
+		dataType: int64
+		lineageTag: 582350ae-2f4d-5b12-993f-993c33744f04
+		summarizeBy: none
+		sourceColumn: type_sort
+
+	partition 'Exception Type' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_exception_type.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"exception_type", type text}, {"owner", type text}, {"next_step", type text}, {"type_sort", Int64.Type}}, "en-US")
+				in
+				    Typed

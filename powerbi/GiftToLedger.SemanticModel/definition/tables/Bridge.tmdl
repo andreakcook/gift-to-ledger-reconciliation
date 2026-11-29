@@ -1,0 +1,54 @@
+table Bridge
+	lineageTag: a269ed0c-ab01-5e40-b3c7-8f73f3606d9b
+
+	measure 'Gap' = [Development Reported] - [Finance Booked]
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 628ebd76-422f-52cf-84e8-5eb01fbb879e
+
+	measure 'Bridge Amount' = SUM(Bridge[Amount])
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 37379a72-38a5-50ac-8c92-d865d6b7d158
+
+	measure 'Explained by Items' = -CALCULATE(SUM(Bridge[Amount]), NOT (Bridge[Step] IN {"Development reported", "Finance booked", "Unexplained"}))
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 429883f6-1ad5-5c2b-b567-696e96152b61
+
+	measure 'Unexplained' = [Gap] - [Explained by Items]
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 912eb32f-1e9c-5961-956b-7f94c9651ecd
+
+	column 'Fund Code'
+		dataType: string
+		lineageTag: 0f8b222c-4a71-5d21-96d3-d1b07f0cba57
+		summarizeBy: none
+		sourceColumn: fund_code
+
+	column 'Step Sort'
+		dataType: int64
+		lineageTag: 404e086a-b4af-555f-9ff6-baf20d4a46b5
+		summarizeBy: none
+		sourceColumn: step_sort
+
+	column Step
+		dataType: string
+		lineageTag: 0d3f2968-0053-5498-84c1-98a1fbaa6bb6
+		summarizeBy: none
+		sourceColumn: step
+		sortByColumn: 'Step Sort'
+
+	column Amount
+		dataType: decimal
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: f0aaafd6-7ac0-5466-8f6d-d897edbf8c80
+		summarizeBy: sum
+		sourceColumn: amount
+
+	partition Bridge = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_bridge.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"fund_code", type text}, {"step_sort", Int64.Type}, {"step", type text}, {"amount", Currency.Type}}, "en-US")
+				in
+				    Typed

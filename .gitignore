@@ -1,0 +1,23 @@
+# Salesforce
+.sf/
+.sfdx/
+.localdevserver/
+deploy-options.json
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+
+# Local exports and scratch runs
+exports/
+
+# Power BI Desktop local files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Secrets and OS files
+.env
+.DS_Store
+Thumbs.db

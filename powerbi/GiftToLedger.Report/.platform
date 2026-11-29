@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "GiftToLedger"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "432f40de-e3a4-562c-aed8-f825b581ffa2"
+  }
+}

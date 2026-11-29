@@ -1,0 +1,88 @@
+table 'Ledger Line'
+	lineageTag: f25db51e-900c-599a-aa6c-66bb61b5d6a8
+
+	measure 'Finance Booked' = CALCULATE(SUM('Ledger Line'[Amount]), 'Ledger Line'[In Period] = 1)
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: ffa76bad-43ba-581e-bcce-0be6427fda30
+
+	measure 'Booked and Matched Share' = DIVIDE(CALCULATE(SUM('Ledger Line'[Amount]), 'Ledger Line'[In Period] = 1, 'Ledger Line'[Recon Status] = "Matched"), [Finance Booked])
+		formatString: 0.0%
+		lineageTag: 78e0c524-7bf0-5632-8657-ab4238ca4fb5
+
+	column 'Line ID'
+		dataType: string
+		lineageTag: 1636cc4c-5980-5a8b-8b09-4e129decc31f
+		summarizeBy: none
+		sourceColumn: line_id
+
+	column 'JE Number'
+		dataType: string
+		lineageTag: 83cf5ed6-e7e1-55dd-8b99-52f9a87f8035
+		summarizeBy: none
+		sourceColumn: je_number
+
+	column 'Entry Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 5cc4233a-3aac-5fc1-8dc6-c25d45b0bc55
+		summarizeBy: none
+		sourceColumn: entry_date
+
+	column 'Account Number'
+		dataType: string
+		lineageTag: f355934b-de6c-5422-8bb5-7acbe8ceb814
+		summarizeBy: none
+		sourceColumn: account_number
+
+	column 'Fund Code'
+		dataType: string
+		lineageTag: 178ae8cf-91a0-5264-9e7d-21cbb390677e
+		summarizeBy: none
+		sourceColumn: fund_code
+
+	column Amount
+		dataType: decimal
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: f860ba85-6c24-5701-b007-edfd4f8e35c1
+		summarizeBy: sum
+		sourceColumn: amount
+
+	column Memo
+		dataType: string
+		lineageTag: 07cdc1a4-1c03-5440-bedf-0fb3e92026fd
+		summarizeBy: none
+		sourceColumn: memo
+
+	column 'In Period'
+		dataType: int64
+		lineageTag: 9d3d9ec2-a09b-5f70-a1a2-f02d79678756
+		summarizeBy: none
+		sourceColumn: in_period
+
+	column 'Recon Status'
+		dataType: string
+		lineageTag: 3253d290-5abd-5904-bd3b-7bb058b891e4
+		summarizeBy: none
+		sourceColumn: recon_status
+
+	column 'Match ID'
+		dataType: string
+		lineageTag: bc3bae0a-6e3a-5a71-b85a-de8550c162a9
+		summarizeBy: none
+		sourceColumn: match_id
+
+	column 'Exception ID'
+		dataType: string
+		lineageTag: e7fb227b-c9d1-5557-92b1-8415f3c18078
+		summarizeBy: none
+		sourceColumn: exception_id
+
+	partition 'Ledger Line' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_ledger_line.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"line_id", type text}, {"je_number", type text}, {"entry_date", type date}, {"account_number", type text}, {"fund_code", type text}, {"amount", Currency.Type}, {"memo", type text}, {"in_period", Int64.Type}, {"recon_status", type text}, {"match_id", type text}, {"exception_id", type text}}, "en-US")
+				in
+				    Typed

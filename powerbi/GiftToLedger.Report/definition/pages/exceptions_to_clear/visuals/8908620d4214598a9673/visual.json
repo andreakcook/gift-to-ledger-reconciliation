@@ -1,0 +1,199 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.3.0/schema.json",
+  "name": "8908620d4214598a9673",
+  "position": {
+    "x": 336,
+    "y": 24,
+    "z": 0,
+    "width": 920,
+    "height": 672
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Exception"
+                    }
+                  },
+                  "Property": "Exception ID"
+                }
+              },
+              "queryRef": "Exception.Exception ID",
+              "nativeQueryRef": "Exception ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Exception"
+                    }
+                  },
+                  "Property": "Exception Type"
+                }
+              },
+              "queryRef": "Exception.Exception Type",
+              "nativeQueryRef": "Exception Type"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Exception"
+                    }
+                  },
+                  "Property": "Status"
+                }
+              },
+              "queryRef": "Exception.Status",
+              "nativeQueryRef": "Status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fund"
+                    }
+                  },
+                  "Property": "Fund Name"
+                }
+              },
+              "queryRef": "Fund.Fund Name",
+              "nativeQueryRef": "Fund Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Exception"
+                    }
+                  },
+                  "Property": "Donor Name"
+                }
+              },
+              "queryRef": "Exception.Donor Name",
+              "nativeQueryRef": "Donor Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Exception"
+                    }
+                  },
+                  "Property": "Difference"
+                }
+              },
+              "queryRef": "Exception.Difference",
+              "nativeQueryRef": "Difference"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Exception"
+                    }
+                  },
+                  "Property": "Owner"
+                }
+              },
+              "queryRef": "Exception.Owner",
+              "nativeQueryRef": "Owner"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Exception"
+                    }
+                  },
+                  "Property": "Next Step"
+                }
+              },
+              "queryRef": "Exception.Next Step",
+              "nativeQueryRef": "Next Step"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Exception"
+                    }
+                  },
+                  "Property": "Note"
+                }
+              },
+              "queryRef": "Exception.Note",
+              "nativeQueryRef": "Note"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Exception"
+                    }
+                  },
+                  "Property": "Gift IDs"
+                }
+              },
+              "queryRef": "Exception.Gift IDs",
+              "nativeQueryRef": "Gift IDs"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Exception"
+                    }
+                  },
+                  "Property": "JE Numbers"
+                }
+              },
+              "queryRef": "Exception.JE Numbers",
+              "nativeQueryRef": "JE Numbers"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Exceptions to clear, with owner and next step'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

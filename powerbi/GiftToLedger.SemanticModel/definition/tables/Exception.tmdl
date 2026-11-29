@@ -1,0 +1,131 @@
+table Exception
+	lineageTag: 3a9fee9e-fbff-56a3-8e38-7a27d89c6e54
+
+	measure 'Open Items' = CALCULATE(COUNTROWS(Exception), Exception[Status] = "Open")
+		formatString: 0
+		lineageTag: b4a1695a-3258-5780-b125-82d0023ea319
+
+	measure 'Watch Items' = CALCULATE(COUNTROWS(Exception), Exception[Status] = "Watch")
+		formatString: 0
+		lineageTag: 8fc00172-0f2f-502d-ac4d-c2a9a1f8f687
+
+	measure 'Open Item Amount' = CALCULATE(SUM(Exception[Difference]), Exception[Status] = "Open")
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: f745850a-0f65-52bd-a52f-e7e9f0f1c670
+
+	column 'Exception ID'
+		dataType: string
+		lineageTag: d4882f00-b055-5ea6-a35d-7fc83469a78e
+		summarizeBy: none
+		sourceColumn: exception_id
+
+	column 'Exception Type'
+		dataType: string
+		lineageTag: e326ddbd-8c6f-5cc3-8256-3197c8c4c792
+		summarizeBy: none
+		sourceColumn: exception_type
+
+	column Status
+		dataType: string
+		lineageTag: 57cb8011-5522-5ffe-b143-5a5c6ba7be5c
+		summarizeBy: none
+		sourceColumn: status
+
+	column 'Fund Code'
+		dataType: string
+		lineageTag: c79bd58f-5f9c-5be7-9dc6-5bc0477384ad
+		summarizeBy: none
+		sourceColumn: fund_code
+
+	column 'Development Fund Code'
+		dataType: string
+		lineageTag: 94464b4e-f0c7-54e0-8dac-907d813b6f73
+		summarizeBy: none
+		sourceColumn: development_fund_code
+
+	column 'Ledger Fund Code'
+		dataType: string
+		lineageTag: 3abe72d6-55f4-565a-8547-891072f4723b
+		summarizeBy: none
+		sourceColumn: ledger_fund_code
+
+	column 'Donor Name'
+		dataType: string
+		lineageTag: bb87b30d-1fda-540f-86a4-6837f06a2fc0
+		summarizeBy: none
+		sourceColumn: donor_name
+
+	column 'Gift IDs'
+		dataType: string
+		lineageTag: 5ecde319-2a33-53c8-9640-c28f701e9653
+		summarizeBy: none
+		sourceColumn: gift_ids
+
+	column 'JE Numbers'
+		dataType: string
+		lineageTag: c26eea06-5b6b-5c70-b0d9-73e9fbbf5349
+		summarizeBy: none
+		sourceColumn: je_numbers
+
+	column 'Gift Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 4bf6bf30-73cf-5132-ad5e-8f16ca8e3385
+		summarizeBy: none
+		sourceColumn: gift_date
+
+	column 'Ledger Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 3a5e53ef-11f6-50a0-9759-d96a22e44e33
+		summarizeBy: none
+		sourceColumn: ledger_date
+
+	column 'Development Amount'
+		dataType: decimal
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 4ea46582-c4e0-59e2-a5fe-ff6c99dc50cd
+		summarizeBy: sum
+		sourceColumn: development_amount
+
+	column 'Ledger Amount'
+		dataType: decimal
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 178ad765-95dd-5830-8793-149408ccf95a
+		summarizeBy: sum
+		sourceColumn: ledger_amount
+
+	column Difference
+		dataType: decimal
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: d05fcfdb-0802-5395-9bca-0750182c61c2
+		summarizeBy: sum
+		sourceColumn: difference
+
+	column Owner
+		dataType: string
+		lineageTag: 5de30008-b787-5f4e-9a38-785febbc9418
+		summarizeBy: none
+		sourceColumn: owner
+
+	column 'Next Step'
+		dataType: string
+		lineageTag: 9a330622-a91b-57b4-86c9-383c2d333779
+		summarizeBy: none
+		sourceColumn: next_step
+
+	column Note
+		dataType: string
+		lineageTag: 47de1250-4e2e-5ff6-9d20-7c77e38e56c1
+		summarizeBy: none
+		sourceColumn: note
+
+	partition Exception = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_exception.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"exception_id", type text}, {"exception_type", type text}, {"status", type text}, {"fund_code", type text}, {"development_fund_code", type text}, {"ledger_fund_code", type text}, {"donor_name", type text}, {"gift_ids", type text}, {"je_numbers", type text}, {"gift_date", type date}, {"ledger_date", type date}, {"development_amount", Currency.Type}, {"ledger_amount", Currency.Type}, {"difference", Currency.Type}, {"owner", type text}, {"next_step", type text}, {"note", type text}}, "en-US")
+				in
+				    Typed

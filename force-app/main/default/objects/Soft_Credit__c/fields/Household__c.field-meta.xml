@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Household__c</fullName>
+<deleteConstraint>SetNull</deleteConstraint>
+    <description>The household that receives recognition for this gift.</description>
+    <label>Household</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Soft Credits</relationshipLabel>
+    <relationshipName>Soft_Credits</relationshipName>
+    <required>false</required>
+    <type>Lookup</type>
+</CustomField>

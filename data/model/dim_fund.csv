@@ -1,0 +1,6 @@
+fund_code,fund_name,restriction,gl_class,fund_sort
+GEN,Annual Campaign,Unrestricted,Unrestricted,1
+EVT,Fall Gala,Unrestricted,Special Events,2
+YTH,Youth Scholarship Fund,Restricted,Youth Scholarship,3
+FAM,Family Assistance Fund,Restricted,Family Assistance,4
+AQU,Lakeside Pool Renewal,Restricted,Pool Renewal,5

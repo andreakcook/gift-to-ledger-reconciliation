@@ -1,0 +1,4 @@
+expression DataFolder = "C:\gift-to-ledger-reconciliation\data\model" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 87a08563-3107-54a2-9204-5a54f3c072ec
+
+	annotation PBI_ResultType = Text

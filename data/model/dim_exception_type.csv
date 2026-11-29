@@ -1,0 +1,7 @@
+exception_type,owner,next_step,type_sort
+Timing,Staff accountant,No entry. Confirm it lands in the next month's deposit; escalate if it is still open then.,1
+Fund mismatch,"Development operations, then staff accountant",Development confirms the donor's designation from the gift record; finance posts the reclass if the ledger is wrong.,2
+Missing in ledger,Staff accountant,"Find the deposit on the bank statement and book it. If the gift never reached the bank, development follows up with the donor.",3
+Missing in Salesforce,Development operations,Enter the gift in Salesforce with its fund and send the acknowledgment.,4
+Pledge treatment,Finance director and development director,Agree how this pledge is recorded (full pledge receivable or cash as received) and apply the same policy on both sides.,5
+Soft credit,Development operations,No ledger entry. Report raised totals on hard credit only so the gift is not counted twice.,6

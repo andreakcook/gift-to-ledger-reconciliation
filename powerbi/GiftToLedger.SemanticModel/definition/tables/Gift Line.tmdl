@@ -1,0 +1,100 @@
+table 'Gift Line'
+	lineageTag: c4d66974-ccaf-5b04-8816-81efe6434ff9
+
+	measure 'Development Reported' = CALCULATE(SUM('Gift Line'[Amount]), 'Gift Line'[In Period] = 1)
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: b87ab60c-dde0-5468-b454-54fe2fb57abe
+
+	measure 'Development Hard Credit' = CALCULATE(SUM('Gift Line'[Amount]), 'Gift Line'[In Period] = 1, 'Gift Line'[Credit Type] = "Hard")
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: b21dd2de-867d-5323-a380-c77121c0d0ee
+
+	column 'Line ID'
+		dataType: string
+		lineageTag: 360d7e77-a65a-5979-9129-e397acc0651d
+		summarizeBy: none
+		sourceColumn: line_id
+
+	column 'Gift ID'
+		dataType: string
+		lineageTag: 77352ef8-9111-5108-8bdc-e96ddd906689
+		summarizeBy: none
+		sourceColumn: gift_id
+
+	column 'Donor Name'
+		dataType: string
+		lineageTag: a1671b6e-4a1f-5032-827f-0ab75dd938fc
+		summarizeBy: none
+		sourceColumn: donor_name
+
+	column 'Fund Code'
+		dataType: string
+		lineageTag: 926e8cd9-8624-58a1-ac4a-2dc2f477fd92
+		summarizeBy: none
+		sourceColumn: fund_code
+
+	column 'Gift Date'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: b6932893-f84c-59d6-9e26-c86478efbfd7
+		summarizeBy: none
+		sourceColumn: gift_date
+
+	column Amount
+		dataType: decimal
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: a1005368-ffef-5dfd-88ac-36ed9b94f22b
+		summarizeBy: sum
+		sourceColumn: amount
+
+	column 'Gift Type'
+		dataType: string
+		lineageTag: ee4d4710-0847-5ec7-a948-548326dbdd11
+		summarizeBy: none
+		sourceColumn: gift_type
+
+	column 'Deposit Batch'
+		dataType: string
+		lineageTag: c32c9e89-dd77-56dc-b1f1-3baf9fb4c35b
+		summarizeBy: none
+		sourceColumn: deposit_batch
+
+	column 'Credit Type'
+		dataType: string
+		lineageTag: f8225eb9-31bb-5b46-91ee-d6597d98404a
+		summarizeBy: none
+		sourceColumn: credit_type
+
+	column 'In Period'
+		dataType: int64
+		lineageTag: 2bfd9e84-33b3-5951-94f3-5216f2ca81d7
+		summarizeBy: none
+		sourceColumn: in_period
+
+	column 'Recon Status'
+		dataType: string
+		lineageTag: 500094c9-1ce3-53c7-b3d1-87fb7e616389
+		summarizeBy: none
+		sourceColumn: recon_status
+
+	column 'Match ID'
+		dataType: string
+		lineageTag: e1a3537c-05ae-59e3-978b-3e94edab1701
+		summarizeBy: none
+		sourceColumn: match_id
+
+	column 'Exception ID'
+		dataType: string
+		lineageTag: 29f433e1-2218-5840-8348-1692c4893ed2
+		summarizeBy: none
+		sourceColumn: exception_id
+
+	partition 'Gift Line' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_gift_line.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"line_id", type text}, {"gift_id", type text}, {"donor_name", type text}, {"fund_code", type text}, {"gift_date", type date}, {"amount", Currency.Type}, {"gift_type", type text}, {"deposit_batch", type text}, {"credit_type", type text}, {"in_period", Int64.Type}, {"recon_status", type text}, {"match_id", type text}, {"exception_id", type text}}, "en-US")
+				in
+				    Typed
