@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the fictional Riverbend gift and ledger files for the October 2026 close.
+"""Build the sample gift and ledger files for the October 2026 close.
 
 Writes, with a fixed seed so every run is identical:
   data/salesforce/funds.csv          the five funds and their accounting class
@@ -11,8 +11,8 @@ Writes, with a fixed seed so every run is identical:
 
 Routine gifts are random. The story beats (listed in the README) are planted on purpose so the
 matcher has something real to find. Donors are the households in data/households.csv, a copy
-of the IDs and names from the shared fictional riverbend-demo-data set, so gifts link to the same
-household Accounts the other Riverbend demos load.
+of the IDs and names from a shared sample set, so gifts link to the same
+household Accounts the other demos load.
 
 Usage:
     python3 scripts/make_sample_data.py
@@ -50,7 +50,7 @@ ACCOUNT_NAMES = {
     "4510": "Program Fees",
     "6150": "Payment Processing Fees",
 }
-DAF_DONOR = ("ORG-DAF-01", "Riverbend Giving Fund (donor-advised)")
+DAF_DONOR = ("ORG-DAF-01", "Community Giving Fund (donor-advised)")
 
 
 @dataclass
@@ -208,9 +208,9 @@ def build_ledger(gifts: list[Gift]) -> list[JournalEntry]:
         entries.append(je)
 
     # Story beat: a grant booked by finance that development has not entered yet.
-    entries.append(JournalEntry("", dt.date(2026, 10, 14), "Grant deposit, Riverbend Valley Foundation", [
+    entries.append(JournalEntry("", dt.date(2026, 10, 14), "Grant deposit, Community foundation", [
         ("1010", "", 500_000, 0, "Grant deposit"),
-        ("4020", "Family Assistance", 0, 500_000, "Riverbend Valley Foundation grant, family assistance"),
+        ("4020", "Family Assistance", 0, 500_000, "Community foundation grant, family assistance"),
     ]))
     # Story beat: first pledge payment. Finance booked the cash received, not the full pledge.
     entries.append(JournalEntry("", dt.date(2026, 10, 16), "Pledge payment 1 of 3, pool renewal", [

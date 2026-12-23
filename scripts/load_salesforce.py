@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Load the fictional Riverbend gifts into a Salesforce org that has this repo's metadata deployed.
+"""Load the sample gifts into a Salesforce org that has this repo's metadata deployed.
 
 Every record is upserted by an external ID, so the script can be rerun without creating
 duplicates. Load order:
   1. Donor Accounts (households and one donor-advised fund), by Dataset_Id__c. Households are
-     the same Accounts the other Riverbend demos load; only the name is set here.
+     the same Accounts the other demos load; only the name is set here.
   2. Funds (Fund__c), by Fund_Code__c.
   3. Gifts (Opportunity, stage Closed Won), by Dataset_Id__c.
   4. Gift allocations (Gift_Allocation__c), by Dataset_Id__c.

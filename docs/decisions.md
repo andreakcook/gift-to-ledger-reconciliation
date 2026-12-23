@@ -1,6 +1,6 @@
 # Decisions
 
-Short records of the choices that shape this build. Each one names what was given up.
+Short records of the choices that shape this solution. Each one names what was given up.
 
 ## 1. Match at the deposit, not the gift
 

@@ -1,4 +1,4 @@
-"""Small Salesforce REST client for the Gift-to-Ledger demo scripts (same client as the other Riverbend Salesforce demos).
+"""Small Salesforce REST client for the Gift-to-Ledger demo scripts (same client as the other Salesforce demos).
 
 Python 3 standard library only. Every call goes through `sf api request rest`,
 so the sf CLI handles authentication and no token or secret touches this project.

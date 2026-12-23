@@ -9,22 +9,20 @@
 
 **Stack:** Salesforce · Power BI · Python  
 **Tests:** 48 passing  
-**More builds:** [andreakcook.github.io](https://andreakcook.github.io)
+**More solutions:** [andreakcook.github.io](https://andreakcook.github.io)
 <!-- /portfolio:glance -->
 
-## The problem and how we found it
+## The problem
 
-**The pain.** Development and finance each keep honest numbers, and every month someone spends days explaining why the two totals differ.
+**What happens today.** Development and finance each keep careful records, and every month someone spends days explaining why the two totals differ.
 
-**The discovery question that surfaces it.** "Right now, when the board asks how much was raised, whose number do you give, and how do you square it with the other?"
+**The question to ask.** "Right now, when the board asks how much was raised, whose number do you give, and how do you square it with the other?"
 
-**The answer, in one line.** Gifts are matched to ledger entries by fund, every difference gets a type and an owner, and the two totals are proven to bridge to the cent.
+**What this does about it.** Gifts are matched to ledger entries by fund, every difference gets a type and an owner, and the two totals are proven to bridge to the cent.
 
-The longer version:
+At most nonprofits, two good teams keep two sets of numbers. Development records gifts in Salesforce by donor and fund; finance books deposits in the general ledger by account and class. At month end the totals rarely agree, and both teams are usually right: a check arrived on the 30th and was deposited on the 2nd, a pledge counts in one place and the payment in the other, a gift was designated to scholarships and booked to the annual fund. Sorting that out by hand takes days each close, and the leadership question (are we on track, by fund?) waits until it is done.
 
-At most nonprofits, two good teams keep two honest sets of numbers. Development records gifts in Salesforce by donor and fund; finance books deposits in the general ledger by account and class. At month end the totals rarely agree, and both teams are usually right: a check arrived on the 30th and was deposited on the 2nd, a pledge counts in one place and the payment in the other, a gift was designated to scholarships and booked to the annual fund. Sorting that out by hand takes days each close, and the leadership question (are we on track, by fund?) waits until it is done.
-
-This repo answers the question for one fictional month. It matches Salesforce gifts to ledger journal entries by fund, amount and date, sorts every difference into a type with a named owner and a next step, and proves the two totals bridge to the cent. Fictional organization: Riverbend Community Association. All data is synthetic.
+This repo answers the question for one month at a community nonprofit. It matches Salesforce gifts to ledger journal entries by fund, amount and date, sorts every difference into a type with a named owner and a next step, and proves the two totals bridge to the cent. Modeled on real finance and operations work. Sample data throughout, so client information stays private.
 
 **Where else this fits.** Anywhere one team records revenue and another books it: membership dues, event revenue, grant draws, or a growing business where sales and accounting each keep their own totals.
 
@@ -132,7 +130,7 @@ To change the sample: `python3 scripts/make_sample_data.py` (fixed seed, identic
 
 ## Taking it to production
 
-Sample data modeled on how real membership and finance operations run. Simplified for the sample build:
+Sample data modeled on how real membership and finance operations run. Simplified for this sample:
 
 - One month, one ledger export file, three contribution accounts (`config/recon.json`).
 - Item status is recomputed each run. A real close needs each item's status and closing note to persist (a Salesforce object or a SharePoint list).

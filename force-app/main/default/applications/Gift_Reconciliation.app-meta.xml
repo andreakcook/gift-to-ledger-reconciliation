@@ -13,7 +13,7 @@
         <headerColor>#16304A</headerColor>
         <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
     </brand>
-    <description>Gifts by fund, ready to reconcile with what finance booked. Demo on fictional Riverbend data.</description>
+    <description>Gifts by fund, ready to reconcile with what finance booked. Demo on sample data.</description>
     <formFactors>Large</formFactors>
     <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
     <label>Gift Reconciliation</label>

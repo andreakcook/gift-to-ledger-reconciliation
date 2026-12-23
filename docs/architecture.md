@@ -72,5 +72,5 @@ person in Salesforce or the ledger, not by this tool.
 | Power BI tables | `recon/model.py` -> `data/model/` | Star schema CSVs plus `run_summary.json` |
 | Power BI project | `powerbi/build_pbip.py` -> `powerbi/GiftToLedger.pbip` | Three pages: Raised vs booked, Exceptions to clear, Budget vs raised |
 | Salesforce metadata | `force-app/main/default/` | Fund, Gift Allocation and Soft Credit objects, gift fields on Opportunity, app, gift page, report type and three reports, permission set |
-| Demo loader | `scripts/load_salesforce.py` | Seeds a Developer Edition org with the fictional sample data. Setup only; not part of the month-end run. |
+| Demo loader | `scripts/load_salesforce.py` | Seeds a Developer Edition org with the sample data. Setup only; not part of the month-end run. |
 | Month-end routine | `docs/month-end-routine.md` | Who does what on business days 1 to 5, ending with the two directors signing off the bridge |
